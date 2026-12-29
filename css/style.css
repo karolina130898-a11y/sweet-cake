@@ -1,0 +1,158 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff8f5;
+    color: #543b3b;
+}
+
+header {
+    background: #f7d9dc;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #9c5264;
+}
+
+nav a {
+    text-decoration: none;
+    color: #543b3b;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #c46d87;
+}
+
+.hero {
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    background: linear-gradient(
+        90deg,
+        #f8dfe0,
+        #fff1ed
+    );
+}
+
+.hero-text {
+    max-width: 550px;
+}
+
+.subtitle {
+    color: #b66a7e;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    line-height: 1.7;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 25px;
+    background: #c77c91;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+.btn:hover {
+    background: #a95e75;
+}
+
+.about, .products {
+    padding: 55px 8%;
+    text-align: center;
+}
+
+.about p {
+    max-width: 650px;
+    margin: 20px auto;
+    line-height: 1.8;
+}
+
+h2 {
+    font-size: 30px;
+    margin-bottom: 30px;
+    color: #9c5264;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px #00000012;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 13px;
+}
+
+.card h3 {
+    margin: 15px;
+    color: #a95e75;
+}
+
+.card p {
+    margin-bottom: 15px;
+}
+
+footer {
+    text-align: center;
+    background: #f7d9dc;
+    padding: 25px;
+}
+
+@media (max-width: 700px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
